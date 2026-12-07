@@ -58,3 +58,6 @@ After changes, check every panel's four regions against the truth table
 NOT Tiger 1100. One way is to sample a small patch of the output in each
 region (outside both, Nassau only, Tiger only, the overlap) and test for
 orange.
+
+`outputs/` is checked in so the README can show the images: after changing
+`make.sh`, rerun it and commit the regenerated PNGs with the change.

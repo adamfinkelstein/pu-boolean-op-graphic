@@ -125,7 +125,7 @@ grid() {  # out op...
     x=$(( (i % 2) * (PW + GUT) )); y=$(( (i / 2) * (PH + GUT) ))
     args+=( "$TMP/p$i.png" -geometry +$x+$y -composite )
   done
-  magick -size ${SIZE}x$(( rows*PH + (rows-1)*GUT )) xc:white "${args[@]}" "$out"
+  magick -size ${SIZE}x$(( rows*PH + (rows-1)*GUT )) xc:white "${args[@]}" -depth 8 "$out"
   echo "wrote $out"
 }
 

@@ -6,6 +6,10 @@ and orange, with x = Tiger (left circle) and y = Nassau Hall (right circle).
 Inspired by IFL Science's Halloween graphic "Trick OR Treat":
 https://www.instagram.com/iflscience/p/DBzmzM8TaV9
 
+![Tiger AND/NAND/OR/NOR/XOR/XNOR Nassau](outputs/tiger-nassau.png)
+
+![Input regions key and NOT Tiger](outputs/regions-not.png)
+
 ## Run
 
 Needs ImageMagick 7 (`brew install imagemagick`). From this folder:
@@ -15,7 +19,8 @@ Needs ImageMagick 7 (`brew install imagemagick`). From this folder:
 ```
 
 This reads `inputs/tiger.jpg` and `inputs/nassau.jpg` and writes the following
-(`outputs/` is created if needed and is not checked in):
+(`outputs/` is created if needed). The outputs are checked in so this README
+can show them: after changing `make.sh`, rerun it and commit the new images.
 
 * `outputs/tiger-nassau.png`: six panels in a 2x3 grid, each row an
   operation and its negation:
